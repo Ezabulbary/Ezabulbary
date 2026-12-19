@@ -20,7 +20,7 @@
 👯 &emsp; Open to collaborating on **B2B Outbound Systems, Automation & Full-Stack Web Apps**  
 💬 &emsp; Ask me about **Cold Email Deliverability, Google Workspace/M365 Scaling, Cloudflare API & MERN Stack**  
 📧 &emsp; How to reach me: **ezabul.bary@gmail.com**  
-⚡ &emsp; Fun fact: I'm a tech & infrastructure builder with a background in the arts—and a Rubik's Cube speedcuber learning F2L!
+⚡ &emsp; Fun fact: I'm a tech & infrastructure builder with a background in the arts, and a Rubik's Cube speedcuber learning F2L!
 
 ---
 
