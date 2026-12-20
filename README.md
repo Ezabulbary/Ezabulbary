@@ -1,5 +1,3 @@
-![Github Banner](https://user-images.githubusercontent.com/73765777/131380754-474d4048-9039-40a5-8f7c-0b45166b36b4.png)
-
 # Hi there, I'm Ezabul Bary! 👋
 
 #### Cold Email Infrastructure & Lead Generation Specialist | Automation Builder | MERN Stack Developer from Bangladesh
